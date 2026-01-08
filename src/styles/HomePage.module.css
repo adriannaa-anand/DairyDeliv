@@ -1,0 +1,91 @@
+.container {
+  width: 100%;
+  min-height: calc(100vh - 70px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.hero {
+  max-width: 900px;
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #000000; /* BLACK */
+}
+
+.subtitle {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin-bottom: 35px;
+  color: #000000; /* BLACK */
+}
+
+.startBtn {
+  padding: 14px 36px;
+  background: #2563eb;
+  color: #ffffff;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.startBtn:hover {
+  background: #1e40af;
+}
+
+.features {
+  width: 100%;
+  max-width: 1100px;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 2.1rem;
+  margin-bottom: 40px;
+  color: #1e293b;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+.homeContainer {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px;
+}

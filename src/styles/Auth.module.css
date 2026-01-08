@@ -1,0 +1,81 @@
+/* ===== Fullscreen Modal Container ===== */
+.authContainer {
+  position: fixed;              /* ✅ modal behavior */
+  inset: 0;                     /* top:0 right:0 bottom:0 left:0 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8fafc;          /* ✅ single color background */
+  z-index: 1000;
+}
+
+/* ===== Auth Card ===== */
+.authCard {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Headings ===== */
+.authCard h2 {
+  font-size: 28px;
+  color: #0f172a;
+}
+
+.subText {
+  margin: 10px 0 30px;
+  color: #64748b;
+}
+
+/* ===== Inputs ===== */
+.authCard input,
+.authCard select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  font-size: 15px;
+}
+
+/* ===== Button ===== */
+.authCard button {
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.authCard button:hover {
+  background: #1e40af;
+}
+
+/* ===== Switch Text ===== */
+.switchText {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.switchText a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ===== Error Message ===== */
+.error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
