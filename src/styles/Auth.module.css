@@ -79,3 +79,19 @@
   border-radius: 8px;
   margin-bottom: 16px;
 }
+.switchAuth {
+  margin-top: 14px;
+  font-size: 14px;
+  text-align: center;
+  color: #555;
+}
+
+.switchAuth span {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.switchAuth span:hover {
+  text-decoration: underline;
+}
